@@ -27,3 +27,6 @@ Closed-loop position control of the actuators, tuned against the actuator load c
 ## Tools
 
 Simcenter Amesim · hydraulic system modelling · PI/PID control
+
+## Paper 
+Link: https://ieeexplore.ieee.org/document/11741582
